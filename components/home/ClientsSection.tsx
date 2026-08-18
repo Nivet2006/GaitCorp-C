@@ -61,7 +61,7 @@ export default function ClientsSection() {
                 initial={{ opacity: 0, scale: 0.8 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.8 }}
-                className="anime-glow relative z-10 flex h-32 w-48 items-center justify-center rounded-xl border border-dark-border bg-dark-elevated p-6"
+                className="relative z-10 flex items-center justify-center p-4"
               >
                 <Image
                   src={clients[active % clients.length].src}

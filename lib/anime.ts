@@ -258,29 +258,7 @@ function initParallax() {
 
 function initWaveText() {
   queryAll<HTMLElement>(".anime-wave").forEach((el) => {
-    const text = el.textContent ?? "";
-    el.innerHTML = "";
-    text.split("").forEach((char) => {
-      const span = document.createElement("span");
-      span.textContent = char === " " ? "\u00A0" : char;
-      span.style.display = "inline-block";
-      el.appendChild(span);
-    });
-
-    const spans = Array.from(el.querySelectorAll("span"));
-    track(
-      animate(spans, {
-        y: [
-          { to: -8 },
-          { to: 0 },
-          { to: -8 },
-        ],
-        duration: 1200,
-        delay: stagger(60, { from: "center" }),
-        loop: true,
-        ease: "inOutSine",
-      })
-    );
+    // Keep anime-wave text stable without vertical bouncing animation
   });
 }
 
