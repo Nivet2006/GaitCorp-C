@@ -7,7 +7,6 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import ParticleField from "@/components/three/ParticleField";
-import RotatingGear from "@/components/three/RotatingGear";
 import MagneticButton from "@/components/ui/MagneticButton";
 import SplitLine from "@/components/ui/SplitLine";
 import { runAnimeHero } from "@/lib/anime";
@@ -110,11 +109,6 @@ export default function HeroSection() {
         >
           GAIT
         </p>
-      </div>
-
-      {/* 3D accent */}
-      <div className="absolute bottom-32 right-[8%] z-[5] hidden opacity-80 lg:block">
-        <RotatingGear className="h-28 w-28" />
       </div>
 
       {/* Left content — asymmetric, outline typography */}
