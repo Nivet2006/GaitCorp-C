@@ -29,13 +29,15 @@ export default function Footer() {
       <div className="container-gait relative py-20">
         <div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:justify-between">
           <div>
-            <Image
-              src="/no-bg-logo-main.png"
-              alt="GAIT Engineers"
-              width={160}
-              height={94}
-              className="mb-6 h-24 w-auto"
-            />
+            <Link href="/" className="inline-block">
+              <Image
+                src="/no-bg-logo-main.png"
+                alt="GAIT Engineers"
+                width={160}
+                height={94}
+                className="mb-6 h-24 w-auto"
+              />
+            </Link>
             <p className="anime-reveal-left max-w-xs font-dm text-sm text-muted">
               Precision non-ferrous castings & SPM — Bangalore, India.
             </p>
@@ -75,11 +77,11 @@ export default function Footer() {
             ©2025 Gait Engineering Works
           </p>
           <motion.a
-            href="https://devcreationsblr.com"
+            href="https://dotwork.nivet2006.in/"
             target="_blank"
             rel="noopener noreferrer"
             className="relative inline-flex"
-            aria-label="Dev Creations and Solutions"
+            aria-label="Dot Work"
             initial="rest"
             whileHover="hover"
             whileTap="tap"
@@ -114,7 +116,7 @@ export default function Footer() {
             >
               <Image
                 src="/dot-work-white.png"
-                alt="Dev Creations and Solutions"
+                alt="Dot Work"
                 width={240}
                 height={160}
                 className="relative z-10 h-20 w-auto sm:h-24"
