@@ -14,7 +14,7 @@
 | Founder | R.C. Ramesh Babu |
 | Phone | +91-94492-62225 / 9449262225 |
 | Email | ramesh@gaitcorp.in |
-| Address | #26A, Muneeswara Layout, 5th Cross, Near SEA College Arch, K.R. Puram, Bangalore - 560036, Karnataka, India |
+| Address | Kattegenahalli, Karnataka |
 | Years in Business | 20+ years |
 | Projects Delivered | 500+ |
 | On-Time Delivery | 100% |
@@ -222,7 +222,7 @@
 - Contact Info:
   - Phone: +91-94492-62225
   - Email: ramesh@gaitcorp.in
-  - Address: #26A, Muneeswara Layout, 5th Cross, Near SEA College Arch, K.R. Puram, Bangalore - 560036, Karnataka, India
+  - Address: Kattegenahalli, Karnataka
 - CTA: "Get In Touch" button
 - Image: `contact-us.jpg`
 

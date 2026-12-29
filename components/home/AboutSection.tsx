@@ -99,7 +99,7 @@ export default function AboutSection() {
             </ScrollReveal>
           ))}
 
-          <ScrollReveal direction="scale" className="md:col-span-4">
+          <ScrollReveal direction="scale" className="md:col-span-3">
             <div className="anime-flip anime-glow flex h-full flex-col items-center justify-center rounded-2xl border border-primary/30 bg-primary/5 p-8 text-center">
               <AnimatedCounter
                 target={30}
@@ -112,7 +112,7 @@ export default function AboutSection() {
             </div>
           </ScrollReveal>
 
-          <ScrollReveal direction="scale" className="md:col-span-4">
+          <ScrollReveal direction="scale" className="md:col-span-3">
             <div className="anime-reveal-scale flex h-full flex-col items-center justify-center rounded-2xl border border-secondary/30 bg-secondary/5 p-8 text-center">
               <AnimatedCounter
                 target={500}
@@ -125,7 +125,19 @@ export default function AboutSection() {
             </div>
           </ScrollReveal>
 
-          <ScrollReveal direction="scale" className="md:col-span-4">
+          <ScrollReveal direction="scale" className="md:col-span-3">
+            <div className="anime-reveal-scale flex h-full flex-col items-center justify-center rounded-2xl border border-primary/30 bg-primary/5 p-8 text-center">
+              <AnimatedCounter
+                target={5000}
+                className="font-bebas text-7xl text-primary"
+              />
+              <p className="mt-2 font-mono text-[10px] uppercase tracking-widest text-muted">
+                Sq ft area
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal direction="scale" className="md:col-span-3">
             <Link
               href="/about"
               data-cursor-hover

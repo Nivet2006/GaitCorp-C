@@ -161,6 +161,5 @@ export const capabilities = [
 export const contactInfo = {
   phone: "+91-94492-62225",
   email: "ramesh@gaitcorp.in",
-  address:
-    "#26A, Muneeswara Layout, 5th Cross, Near SEA College Arch, K.R. Puram, Bangalore - 560036",
+  address: "Kattegenahalli, Karnataka",
 };

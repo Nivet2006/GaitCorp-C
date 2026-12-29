@@ -28,6 +28,11 @@ export const metadata: Metadata = {
   title: "GAIT Engineering Works | Castings & SPM Solutions",
   description:
     "Bangalore-based industrial engineering firm specialising in Non-Ferrous Castings and Special Purpose Machines. 30+ years of precision engineering excellence.",
+  icons: {
+    icon: "/no-bg-logo-main.png",
+    shortcut: "/no-bg-logo-main.png",
+    apple: "/no-bg-logo-main.png",
+  },
 };
 
 export default function RootLayout({
