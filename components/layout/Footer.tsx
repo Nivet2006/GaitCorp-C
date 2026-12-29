@@ -89,7 +89,7 @@ export default function Footer() {
 
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-dark-border pt-8 sm:flex-row">
           <p className="font-mono text-[10px] text-[#4a4a4a]">
-            ©2025 Gait Engineering Works
+            <span className="font-dm text-[10px]">©</span>{new Date().getFullYear()} Gait Engineering Works
           </p>
           <div
             className="relative inline-flex"

@@ -41,7 +41,7 @@ export default function MagneticButton({
   };
 
   const baseClass = cn(
-    "inline-block rounded font-dm text-lg font-semibold transition-all duration-300",
+    "inline-block rounded-full font-dm text-lg font-semibold transition-all duration-300",
     variant === "primary"
       ? "bg-primary px-10 py-4 text-white hover:scale-[1.02] hover:shadow-[0_0_30px_rgba(237,29,36,0.5)]"
       : "border border-white/30 bg-transparent px-10 py-4 text-white hover:border-primary hover:bg-primary hover:text-white",
